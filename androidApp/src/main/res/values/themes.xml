@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Larch" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <color name="background">#FFF8FAFA</color>
+    <color name="brand">#FF008AA8</color>
+</resources>
