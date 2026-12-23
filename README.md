@@ -120,6 +120,10 @@ xcrun simctl launch booted app.larch -demoProject 129529 [-demoTab kanban] [-dem
 `shared/src/commonTest/.../Fixtures.kt` come from [taiga-doc](https://github.com/taigaio/taiga-doc)
 (MPL-2.0, © Kaleidos INC).
 
+## Who makes it
+
+Larch is developed by [Vortex Labs](https://vortex-labs.de/).
+
 ## Name and trademark
 
 Larch is an independent, open-source client and is not affiliated with or endorsed by
